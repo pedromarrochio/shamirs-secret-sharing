@@ -168,14 +168,6 @@ incompatíveis com o grau admitido podem não ter nenhum polinômio compatível.
 As rotinas de enumeração também impõem um orçamento de trabalho para entradas
 maiores usadas pela biblioteca.
 
-## Roteiro sugerido para a apresentação
-
-1. Execute a opção principal **5** para apresentar o esquema e justificar o sigilo.
-2. No submenu **6**, execute **1**, **3** e **4**: mostre inversos, ambiguidade e vazamento.
-3. Execute **5**: questione a conclusão de que falhar em Lagrange torna o segredo indeterminado.
-4. Execute **6**: mostre que um anel composto pode preservar as propriedades com pontos adequados.
-5. Use **7** para comparar as conclusões. As opções **8**, **10** e **11** ajudam a responder perguntas.
-
 ## Exemplos e experimentos separados
 
 Todos são executáveis; não há experimentos reservados sem implementação:
